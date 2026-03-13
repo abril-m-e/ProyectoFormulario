@@ -6,26 +6,26 @@
 }
 
 body {
-  background: linear-gradient(135deg, #f5f7fa 0%, #e8f4f8 100%);
+  background-color: #f5efe0;
   margin: 0;
-  padding: 0;
+  padding: 20px 0;
 }
 
 .form-contenedor {
-  max-width: 650px;
+  max-width: 750px;  /* 👈 Más ancho para que quepan los campos */
   margin: 2rem auto;
   padding: 2rem;
-  background: white;
+  background: #fffdf5;
   border-radius: 20px;
-  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
-  border-top: 6px solid #FF6B6B;
+  box-shadow: 0 8px 30px rgba(101, 67, 33, 0.12);
+  border-top: 6px solid #c8a45a;
 }
 
 .label-principal {
   display: block;
   margin-bottom: 8px;
   font-weight: 800;
-  color: #333;
+  color: #5c3d1e;
   font-size: 1rem;
 }
 
@@ -34,81 +34,89 @@ body {
   width: 100%;
   max-width: 400px;
   margin-bottom: 15px;
-  border: 2px solid #e0e0e0;
+  border: 2px solid #e8d5b0;
   border-radius: 10px;
   font-size: 1rem;
-  transition: border-color 0.2s;
+  background: #fef9ee;
   outline: none;
+  transition: border-color 0.2s;
+  color: #3d2b1f;
 }
 
 .input-nombre:focus {
-  border-color: #FF6B6B;
+  border-color: #c8a45a;
 }
 
 .separador {
   margin: 1.5rem 0;
   border: none;
-  border-top: 2px dashed #FFE66D;
+  border-top: 2px dashed #e0c080;
 }
 
 h3 {
-  color: #FF6B6B;
+  color: #8B5E3C;
   font-size: 1.3rem;
   font-weight: 800;
   margin-bottom: 1rem;
 }
 
-/* Fila de cada item */
 .item-fila {
   display: flex;
   gap: 8px;
   align-items: center;
   margin-bottom: 10px;
-  background: #f9f9ff;
+  background: #fef6e4;
   padding: 10px 12px;
   border-radius: 12px;
-  border: 2px solid #e8e8ff;
+  border: 2px solid #e8d5a3;
   transition: border-color 0.2s;
+  flex-wrap: wrap;  /* 👈 Esto evita que se salgan */
 }
 
 .item-fila:hover {
-  border-color: #a29bfe;
+  border-color: #c8a45a;
 }
 
-.input-producto, .input-descripcion {
+.input-producto,
+.input-descripcion {
   flex: 2;
+  min-width: 120px;  /* 👈 Ancho mínimo para no aplastarse */
   padding: 8px 12px;
-  border: 2px solid #e0e0e0;
+  border: 2px solid #e8d5b0;
   border-radius: 8px;
   font-size: 0.95rem;
+  background: #fffdf5;
   outline: none;
+  color: #3d2b1f;
   transition: border-color 0.2s;
 }
 
-.input-producto:focus, .input-descripcion:focus {
-  border-color: #a29bfe;
+.input-producto:focus,
+.input-descripcion:focus {
+  border-color: #c8a45a;
 }
 
 .input-cantidad {
   flex: 0 0 70px;
   padding: 8px 10px;
-  border: 2px solid #e0e0e0;
+  border: 2px solid #e8d5b0;
   border-radius: 8px;
   font-size: 0.95rem;
+  background: #fffdf5;
   outline: none;
   text-align: center;
+  color: #3d2b1f;
   transition: border-color 0.2s;
 }
 
 .input-cantidad:focus {
-  border-color: #a29bfe;
+  border-color: #c8a45a;
 }
 
-/* Botones */
 .btn-eliminar {
-  color: #ff4757;
-  background: #fff0f0;
-  border: 2px solid #ff4757;
+  color: #9b3a1a;
+  background: #fde8d8;
+  border: 2px solid #e8a87c;
   padding: 7px 12px;
   cursor: pointer;
   border-radius: 8px;
@@ -119,44 +127,45 @@ h3 {
 }
 
 .btn-eliminar:hover {
-  background: #ff4757;
+  background: #c0522a;
   color: white;
+  border-color: #c0522a;
 }
 
 .btn-agregar {
-  background: linear-gradient(135deg, #43e97b, #38f9d7);
-  color: white;
+  background: #6b8f5e;
+  color: #f5efe0;
   border: none;
   padding: 12px 20px;
   cursor: pointer;
   border-radius: 10px;
   font-weight: 800;
   font-size: 1rem;
-  box-shadow: 0 4px 15px rgba(67, 233, 123, 0.4);
-  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 12px rgba(107, 143, 94, 0.3);
+  transition: all 0.2s;
 }
 
 .btn-agregar:hover {
+  background: #527a46;
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(67, 233, 123, 0.5);
 }
 
 .btn-ver-tabla {
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  color: white;
+  background: #5c3d1e;
+  color: #f5efe0;
   border: none;
   padding: 12px 28px;
   cursor: pointer;
   border-radius: 10px;
   font-weight: 800;
   font-size: 1rem;
-  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
-  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 12px rgba(92, 61, 30, 0.3);
+  transition: all 0.2s;
 }
 
 .btn-ver-tabla:hover {
+  background: #3d2610;
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
 }
 
 .acciones-finales {
