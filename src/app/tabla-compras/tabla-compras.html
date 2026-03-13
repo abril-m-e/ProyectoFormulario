@@ -1,0 +1,27 @@
+<div class="container"> 
+  <h2>Resumen de Compra</h2>
+
+  <table class="stiled-table" *ngIf="items.length > 0; else listaVacia"> 
+    <thead>
+      <tr>
+        <th>Producto</th>
+        <th>Cantidad</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let it of items"> 
+        <td>{{ it.producto }}</td>
+        <td>{{ it.descripcion }}</td>
+        <td>{{ it.cantidad }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <ng-template #listaVacia>
+    <div class="mensaje-vacio">
+      <p>No hay productos en la lista.</p>
+    </div>
+  </ng-template>
+
+  <!-- 👇 Botón para ocultar la tabla en vez de navegar -->
+</div>

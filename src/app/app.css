@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+* {
+  font-family: 'Nunito', sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #e8f4f8 100%);
+  margin: 0;
+  padding: 0;
+}
+
+.form-contenedor {
+  max-width: 650px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  border-top: 6px solid #FF6B6B;
+}
+
+.label-principal {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 800;
+  color: #333;
+  font-size: 1rem;
+}
+
+.input-nombre {
+  padding: 12px 16px;
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+  outline: none;
+}
+
+.input-nombre:focus {
+  border-color: #FF6B6B;
+}
+
+.separador {
+  margin: 1.5rem 0;
+  border: none;
+  border-top: 2px dashed #FFE66D;
+}
+
+h3 {
+  color: #FF6B6B;
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+/* Fila de cada item */
+.item-fila {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 10px;
+  background: #f9f9ff;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 2px solid #e8e8ff;
+  transition: border-color 0.2s;
+}
+
+.item-fila:hover {
+  border-color: #a29bfe;
+}
+
+.input-producto, .input-descripcion {
+  flex: 2;
+  padding: 8px 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input-producto:focus, .input-descripcion:focus {
+  border-color: #a29bfe;
+}
+
+.input-cantidad {
+  flex: 0 0 70px;
+  padding: 8px 10px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  text-align: center;
+  transition: border-color 0.2s;
+}
+
+.input-cantidad:focus {
+  border-color: #a29bfe;
+}
+
+/* Botones */
+.btn-eliminar {
+  color: #ff4757;
+  background: #fff0f0;
+  border: 2px solid #ff4757;
+  padding: 7px 12px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.btn-eliminar:hover {
+  background: #ff4757;
+  color: white;
+}
+
+.btn-agregar {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 1rem;
+  box-shadow: 0 4px 15px rgba(67, 233, 123, 0.4);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-agregar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(67, 233, 123, 0.5);
+}
+
+.btn-ver-tabla {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  cursor: pointer;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 1rem;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-ver-tabla:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+}
+
+.acciones-finales {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}

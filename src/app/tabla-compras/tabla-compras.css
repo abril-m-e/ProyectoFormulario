@@ -1,0 +1,63 @@
+.container {
+  max-width: 650px;
+  margin: 1.5rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  border-top: 6px solid #667eea;
+}
+
+h2 {
+  text-align: center;
+  font-weight: 800;
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.stiled-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.stiled-table thead tr {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  font-weight: 800;
+  text-align: left;
+}
+
+.stiled-table th,
+.stiled-table td {
+  padding: 14px 18px;
+}
+
+.stiled-table tbody tr {
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.2s;
+}
+
+.stiled-table tbody tr:nth-of-type(even) {
+  background-color: #f9f8ff;
+}
+
+.stiled-table tbody tr:hover {
+  background-color: #ede9ff;
+}
+
+.stiled-table tbody tr:last-of-type {
+  border-bottom: 3px solid #667eea;
+}
+
+.mensaje-vacio {
+  text-align: center;
+  color: #aaa;
+  font-style: italic;
+  padding: 2rem;
+  background: #f9f9ff;
+  border-radius: 12px;
+}
